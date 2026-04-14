@@ -62,6 +62,31 @@ npm run lint     # Run ESLint
 
 ---
 
+## 📦 Dependencies
+
+### Production Dependencies
+- **next** (16.2.3) - React framework with built-in routing and optimization
+  ```bash
+  npm install next@16.2.3
+  ```
+- **react** (19.2.4) - JavaScript library for building user interfaces
+  ```bash
+  npm install react@19.2.4
+  ```
+- **react-dom** (19.2.4) - React package for working with the DOM
+  ```bash
+  npm install react-dom@19.2.4
+  ```
+
+### Development Dependencies
+- **@tailwindcss/postcss** (^4) - Tailwind CSS PostCSS plugin for styling
+- **babel-plugin-react-compiler** (1.0.0) - React compiler for optimizations
+- **eslint** (^9) - JavaScript linter for code quality
+- **eslint-config-next** (16.2.3) - ESLint configuration for Next.js
+- **tailwindcss** (^4) - Utility-first CSS framework
+
+---
+
 ## 📁 Project Structure
 
 ```
